@@ -710,6 +710,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Obsidian](https://obsidian.md/) - Note-taking & Knowledge Management with Markdown. ![Free][free]
 - [OneNote](http://www.onenote.com/) - Note manager from Microsoft. ![Free][free] & ![Dollar][mon]
 - [Outline](https://www.getoutline.com/) - Your team’s knowledge base. ![Free][free] 
+- [Paperloom](https://apps.apple.com/us/app/paperloom/id6777606993?mt=12) - Private Mac notes with Markdown, Scratch capture, Today planning, iCloud sync, and local AI tools. ![Free][free] & ![Dollar][mon]
 - [QOwnNotes](https://www.qownnotes.org/) - Plain-text file markdown note taking with Nextcloud integration. ![Open Source][oss]
 - [Standard Notes](https://standardnotes.org/) - Free to use, cross-platform sync, and end-to-end privacy. ![Open Source][oss]
 - [Tot](https://tot.rocks/) - Collect & edit text on macOS, iOS, and iPadOS. ![Dollar][mon]
